@@ -248,7 +248,7 @@ def run_patching_singletoken(args):
     - all: All three components
     """
     LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B',
-                'Llama3.2-1B': 'meta-llama/Meta-Llama-3.2-1B'
+                'Llama3.2-1B': 'meta-llama/Llama-3.2-1B'
     }
     llm = LanguageModel(LLM_DICT[args.llm_name], dispatch=True, device_map="auto")
     num_layers = len(llm.model.layers)
@@ -372,7 +372,7 @@ def run_patching_multitoken(args):
     - Option B
     """
     LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B',
-                'Llama3.2-1B': 'meta-llama/Meta-Llama-3.2-1B'
+                'Llama3.2-1B': 'meta-llama/Llama-3.2-1B'
     }
     llm = LanguageModel(LLM_DICT[args.llm_name], dispatch=True, device_map="auto")
     num_layers = len(llm.model.layers)
