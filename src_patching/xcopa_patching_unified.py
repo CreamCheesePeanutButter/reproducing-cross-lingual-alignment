@@ -247,8 +247,11 @@ def run_patching_singletoken(args):
     - layeroutput: Residual stream (layer output)
     - all: All three components
     """
-    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B'}
+    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B',
+                'Llama3.2-1B': 'meta-llama/Meta-Llama-3.2-1B'
+    }
     llm = LanguageModel(LLM_DICT[args.llm_name], dispatch=True, device_map="auto")
+    num_layers = len(llm.model.layers)
 
     # Map patching position to token index
     position_map = {
@@ -305,7 +308,7 @@ def run_patching_singletoken(args):
 
             sample_logits = {}
 
-            for layer_idx in tqdm(range(32), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
+            for layer_idx in tqdm(range(num_layers), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
                 with torch.no_grad():
                     with llm.session() as session:
                         # Extract activations from English prompt
@@ -368,8 +371,11 @@ def run_patching_multitoken(args):
     - Option A
     - Option B
     """
-    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B'}
+    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B',
+                'Llama3.2-1B': 'meta-llama/Meta-Llama-3.2-1B'
+    }
     llm = LanguageModel(LLM_DICT[args.llm_name], dispatch=True, device_map="auto")
+    num_layers = len(llm.model.layers)
 
     # Load data
     eng_prompt_list, eng_answer, eng_target_tokens, xx_prompt_list, xx_answer, xx_target_tokens = load_hf_data(args, llm)
@@ -416,7 +422,7 @@ def run_patching_multitoken(args):
 
             sample_logits = {}
 
-            for layer_idx in tqdm(range(32), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
+            for layer_idx in tqdm(range(num_layers), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
                 with torch.no_grad():
                     with llm.session() as session:
                         # Extract activations from English prompt at 3 positions
