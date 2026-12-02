@@ -253,8 +253,11 @@ def run_patching_singletoken(args):
     - layeroutput: Residual stream (layer output)
     - all: All three components
     """
-    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B'}
+    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B',
+                'Llama3.2-1B': 'meta-llama/Llama-3.2-1B'
+    }
     llm = LanguageModel(LLM_DICT[args.llm_name], dispatch=True, device_map="auto")
+    num_layers = len(llm.model.layers)
 
     # Map patching position to token index
     position_map = {
@@ -379,8 +382,11 @@ def run_patching_multitoken(args):
     - A: (Option A)
     - B: (Option B)
     """
-    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B'}
+    LLM_DICT = {'Llama3.1': 'meta-llama/Meta-Llama-3.1-8B',
+                'Llama3.2-1B': 'meta-llama/Llama-3.2-1B'
+    }
     llm = LanguageModel(LLM_DICT[args.llm_name], dispatch=True, device_map="auto")
+    num_layers = len(llm.model.layers)
 
     # Load data
     eng_prompt_list, eng_answer, eng_target_tokens, xx_prompt_list, xx_answer, xx_target_tokens = load_hf_data(args, llm)
