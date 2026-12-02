@@ -81,7 +81,6 @@ xcopa_english_italian = 'xcopa_eval_Llama3.2-1B_translation-it_AB.jsonl'
 xcopa_italian = 'xcopa_eval_Llama3.2-1B_it_AB.jsonl'
 xcopa_english_thai = 'xcopa_eval_Llama3.2-1B_translation-th_AB.jsonl'
 xcopa_thai = 'xcopa_eval_Llama3.2-1B_th_AB.jsonl'
-# TODO: add english-italian and english-thai for xcopa
 
 xstorycloze_english = 'xstorycloze_eval_Llama3.2-1B_en_AB.jsonl'
 xstorycloze_spanish = 'xstorycloze_eval_Llama3.2-1B_es_AB.jsonl'
