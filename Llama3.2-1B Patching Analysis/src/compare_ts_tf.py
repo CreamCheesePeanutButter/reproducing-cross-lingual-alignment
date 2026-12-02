@@ -68,35 +68,35 @@ def compare(file_path_1, file_path_2):
     return
 
 # File names
-belebele_english = 'belebele_eval_Llama3.2-1B_eng_Latn_ABCD.jsonl'
-belebele_french = 'belebele_eval_Llama3.2-1B_fra_Latn_ABCD.jsonl'
-belebele_german = 'belebele_eval_Llama3.2-1B_deu_Latn_ABCD.jsonl'
-belebele_hindi = 'belebele_eval_Llama3.2-1B_hin_Deva_ABCD.jsonl'
-belebele_italian = 'belebele_eval_Llama3.2-1B_ita_Latn_ABCD.jsonl'
-belebele_portuguese = 'belebele_eval_Llama3.2-1B_por_Latn_ABCD.jsonl'
-belebele_spanish = 'belebele_eval_Llama3.2-1B_spa_Latn_ABCD.jsonl'
+belebele_english = 'belebele/belebele_eval_Llama3.2-1B_eng_Latn_ABCD.jsonl'
+belebele_french = 'belebele/belebele_eval_Llama3.2-1B_fra_Latn_ABCD.jsonl'
+belebele_german = 'belebele/belebele_eval_Llama3.2-1B_deu_Latn_ABCD.jsonl'
+belebele_hindi = 'belebele/belebele_eval_Llama3.2-1B_hin_Deva_ABCD.jsonl'
+belebele_italian = 'belebele/belebele_eval_Llama3.2-1B_ita_Latn_ABCD.jsonl'
+belebele_portuguese = 'belebele/belebele_eval_Llama3.2-1B_por_Latn_ABCD.jsonl'
+belebele_spanish = 'belebele/belebele_eval_Llama3.2-1B_spa_Latn_ABCD.jsonl'
 #belebele_thai = None
 
-xcopa_english_italian = 'xcopa_eval_Llama3.2-1B_translation-it_AB.jsonl'
-xcopa_italian = 'xcopa_eval_Llama3.2-1B_it_AB.jsonl'
-xcopa_english_thai = 'xcopa_eval_Llama3.2-1B_translation-th_AB.jsonl'
-xcopa_thai = 'xcopa_eval_Llama3.2-1B_th_AB.jsonl'
+xcopa_english_italian = 'xcopa/xcopa_eval_Llama3.2-1B_translation-it_AB.jsonl'
+xcopa_italian = 'xcopa/xcopa_eval_Llama3.2-1B_it_AB.jsonl'
+xcopa_english_thai = 'xcopa/xcopa_eval_Llama3.2-1B_translation-th_AB.jsonl'
+xcopa_thai = 'xcopa/xcopa_eval_Llama3.2-1B_th_AB.jsonl'
 
-xstorycloze_english = 'xstorycloze_eval_Llama3.2-1B_en_AB.jsonl'
-xstorycloze_spanish = 'xstorycloze_eval_Llama3.2-1B_es_AB.jsonl'
-xstorycloze_hindi = 'xstorycloze_eval_Llama3.2-1B_hi_AB.jsonl'
+xstorycloze_english = 'xstorycloze/xstorycloze_eval_Llama3.2-1B_en_AB.jsonl'
+xstorycloze_spanish = 'xstorycloze/xstorycloze_eval_Llama3.2-1B_es_AB.jsonl'
+xstorycloze_hindi = 'xstorycloze/xstorycloze_eval_Llama3.2-1B_hi_AB.jsonl'
 
 # English with other languages
-compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_french)
-compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_german)
-compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_hindi)
-compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_italian)
-compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_portuguese)
-compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_spanish)
+compare(FOLDER / belebele_english, FOLDER / belebele_french)
+compare(FOLDER / belebele_english, FOLDER / belebele_german)
+compare(FOLDER / belebele_english, FOLDER / belebele_hindi)
+compare(FOLDER / belebele_english, FOLDER / belebele_italian)
+compare(FOLDER / belebele_english, FOLDER / belebele_portuguese)
+compare(FOLDER / belebele_english, FOLDER / belebele_spanish)
 #compare(FOLDER / belebele_english, FOLDER / belebele_thai)
 
-compare(FOLDER / "xcopa" / xcopa_english_italian, FOLDER / "xcopa" / xcopa_italian)
-compare(FOLDER / "xcopa" / xcopa_english_thai, FOLDER / "xcopa" / xcopa_thai)
+compare(FOLDER / xcopa_english_italian, FOLDER / xcopa_italian)
+compare(FOLDER / xcopa_english_thai, FOLDER / xcopa_thai)
 
-compare(FOLDER / "xstorycloze" / xstorycloze_english, FOLDER / "xstorycloze" / xstorycloze_spanish)
-compare(FOLDER / "xstorycloze" / xstorycloze_english, FOLDER / "xstorycloze" / xstorycloze_hindi)
+compare(FOLDER / xstorycloze_english, FOLDER / xstorycloze_spanish)
+compare(FOLDER / xstorycloze_english, FOLDER / xstorycloze_hindi)
