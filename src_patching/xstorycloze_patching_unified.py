@@ -314,7 +314,7 @@ def run_patching_singletoken(args):
 
             sample_logits = {}
 
-            for layer_idx in tqdm(range(32), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
+            for layer_idx in tqdm(range(num_layers), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
                 with torch.no_grad():
                     with llm.session() as session:
                         # Extract activations from English prompt
@@ -433,7 +433,7 @@ def run_patching_multitoken(args):
 
             sample_logits = {}
 
-            for layer_idx in tqdm(range(32), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
+            for layer_idx in tqdm(range(num_layers), desc=f"Sample {i+1}/{len(idx)} (idx={sample_idx})"):
                 with torch.no_grad():
                     with llm.session() as session:
                         # For multitoken, patch at multiple structural positions
