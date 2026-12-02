@@ -88,16 +88,16 @@ xstorycloze_spanish = 'xstorycloze_eval_Llama3.2-1B_es_AB.jsonl'
 xstorycloze_hindi = 'xstorycloze_eval_Llama3.2-1B_hi_AB.jsonl'
 
 # English with other languages
-compare(FOLDER / belebele_english, FOLDER / belebele_french)
-compare(FOLDER / belebele_english, FOLDER / belebele_german)
-compare(FOLDER / belebele_english, FOLDER / belebele_hindi)
-compare(FOLDER / belebele_english, FOLDER / belebele_italian)
-compare(FOLDER / belebele_english, FOLDER / belebele_portuguese)
-compare(FOLDER / belebele_english, FOLDER / belebele_spanish)
+compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_french)
+compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_german)
+compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_hindi)
+compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_italian)
+compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_portuguese)
+compare(FOLDER / "belebele" / belebele_english, FOLDER / "belebele" / belebele_spanish)
 #compare(FOLDER / belebele_english, FOLDER / belebele_thai)
 
-compare(FOLDER / xcopa_english_italian, FOLDER / xcopa_italian)
-compare(FOLDER / xcopa_english_thai, FOLDER / xcopa_thai)
+compare(FOLDER / "xcopa" / xcopa_english_italian, FOLDER / "xcopa" / xcopa_italian)
+compare(FOLDER / "xcopa" / xcopa_english_thai, FOLDER / "xcopa" / xcopa_thai)
 
-compare(FOLDER / xstorycloze_english, FOLDER / xstorycloze_spanish)
-compare(FOLDER / xstorycloze_english, FOLDER / xstorycloze_hindi)
+compare(FOLDER / "xstorycloze" / xstorycloze_english, FOLDER / "xstorycloze" / xstorycloze_spanish)
+compare(FOLDER / "xstorycloze" / xstorycloze_english, FOLDER / "xstorycloze" / xstorycloze_hindi)
