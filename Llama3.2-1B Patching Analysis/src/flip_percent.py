@@ -98,7 +98,7 @@ def plot(data_path, patching_path, save_path = None, language = None):
     axis1.plot(
         layers,
         correct_logits,
-        label='Eval',
+        label='Correct Answer',
         marker='o',
         color='#009447'
     )
