@@ -23,6 +23,29 @@ Setup the venv
 
 - `uv pip install transformers datasets nnsight accelerate scipy jupyter python-dotenv huggingface_hub`
 
+# To run Alignment experiment
+
+### Extracted layers
+
+- Can be dowloaded using [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1E8KThK_-Mq_WlJfhVeUxBWAw3y0Aj5uA)
+
+### Computed metrics
+
+- available alignment_results\Llama3.2-1B
+
+### Analysis notebook
+
+- Run src_analysis\ts_tf_analysis.ipynb with the venv
+
+# To run Alignment experiment
+
+First run `notebooks\experiment-2-activation-patching.ipynb` for mcqa evaluation
+
+Then run 2 files in `Llama3.2-1B Patching Analysis\src`
+
+- compare ts/tf Llama3.2-1B `Patching Analysis\src\compare_ts_tf.py`
+- % flip `Llama3.2-1B Patching Analysis\src\flip_percent.py`
+
 <!-- ### For arch linux (ignore this)
 
 #### Requirement
