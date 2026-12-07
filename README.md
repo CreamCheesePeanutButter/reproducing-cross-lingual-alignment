@@ -26,11 +26,11 @@ Setup the venv
 # To run Alignment experiment
 
 ### Extracted layers
-
-- Can be dowloaded using [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1E8KThK_-Mq_WlJfhVeUxBWAw3y0Aj5uA)
+Can be extracted from the data `notebooks\extract-embedded-layers.ipynb`
+- However, for simplicity, you can download it using [Google Drive Folder](https://drive.google.com/drive/u/0/folders/1E8KThK_-Mq_WlJfhVeUxBWAw3y0Aj5uA)
 
 ### Computed metrics
-
+Can be run with the embedded data using `notebooks\compute-metric-on-embedded-layers.ipynb`
 - available alignment_results\Llama3.2-1B
 
 ### Analysis notebook
